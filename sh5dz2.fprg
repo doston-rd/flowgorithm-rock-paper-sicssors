@@ -4,9 +4,9 @@
         <attribute name="name" value="sh2dz2"/>
         <attribute name="authors" value="Ravshanov-Doston"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 03:46:49 "/>
+        <attribute name="saved" value="2026-12-17 04:07:38 "/>
         <attribute name="created" value="UmF2c2hhbm92LURvc3RvbjtQQy0wMTsyMDI2LTEyLTE1OyIwMzoxODowNiAiOzMxMDk="/>
-        <attribute name="edited" value="UmF2c2hhbm92LURvc3RvbjtQQy0wMTsyMDI2LTEyLTE3OyIwMzo0Njo0OSAiOzU7MzIzMQ=="/>
+        <attribute name="edited" value="UmF2c2hhbm92LURvc3RvbjtQQy0wMTsyMDI2LTEyLTE3OyIwNDowNzozOCAiOzY7MzIyOA=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -51,10 +51,10 @@
             </while>
             <if expression="wins1==3">
                 <then>
-                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 2 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
+                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 1 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 1 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
+                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 2 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
                 </else>
             </if>
             <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076;&#1086;&#1074;:&quot; &amp; rounds" newline="True"/>
